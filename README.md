@@ -1,6 +1,6 @@
 ## Hi, I'm Irvan
 
-Backend engineer working in **Go**, with 9 years of experience. At Tokopedia I built backend services for a marketplace serving 100M+ users, mostly on the asynchronous side: queue consumers, rate limiting and traffic priority, service boundaries, and the cost of running them. I design the architecture and write the code that ships it.
+Backend engineer working in **Go**, with 9 years of experience. At Tokopedia I built backend services for a marketplace serving 100M+ users, mostly on the asynchronous side: queue consumers, rate limiting and traffic priority, service boundaries, and the cost of running them. I design the architecture and write the code that ships it, these days with AI as a working partner rather than an autopilot. I set the design and the tests, and I own what ships.
 
 ### Selected work (Tokopedia, 2018 – 2026)
 
@@ -15,10 +15,11 @@ Backend engineer working in **Go**, with 9 years of experience. At Tokopedia I b
 
 ### Publications
 
-Two defensive publications in The IP.com Journal:
+Two defensive publications in The IP.com Journal and one peer-reviewed journal paper:
 
 - Message queue consumer resiliency with a distributed leaky-bucket rate limiter and multi-channel routing (2023): [IPCOM/000272821](https://priorart.ip.com/IPCOM/000272821)
 - Product data archival for storage optimization in e-commerce (2024): [IPCOM/000273570](https://priorart.ip.com/IPCOM/000273570)
+- Blockchain-based product qualification system for e-marketplaces using Practical Byzantine Fault Tolerance, JIPI Vol. 8 No. 4 (2023): [article](https://jurnal.stkippgritulungagung.ac.id/index.php/jipi/article/view/4001/1720)
 
 ### Stack
 
