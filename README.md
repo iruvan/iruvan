@@ -1,12 +1,12 @@
 ## Hi, I'm Irvan
 
-Backend engineer working in **Go**, with 9 years of experience. At Tokopedia I built backend services for a marketplace serving 100M+ users, mostly on the asynchronous side: queue consumers, rate limiting and traffic priority, service boundaries, and the cost of running them. I design the architecture and write the code that ships it, these days with AI as a working partner rather than an autopilot. I set the design and the tests, and I own what ships.
+Backend engineer working in **Go**, with 9 years of experience. At Tokopedia I built backend services for a marketplace serving 100M+ users, mostly on the asynchronous side: queue consumers, rate limiting and traffic priority, service boundaries, and the cost of running them. I design the architecture and write the code that ships, these days with AI as a working partner rather than an autopilot. I set the design and the tests, and I own what ships.
 
 ### Selected work (Tokopedia, 2018 – 2026)
 
 - **Consumer resiliency.** Designed the multi-channel routing architecture around a distributed leaky-bucket rate limiter for a product-listing ingestion service fed by 30+ publishers over a 2.8B-document corpus. Monthly CPU-spike incidents: Elasticsearch −98%, Redis −92%, app −90%. The shared library was adopted by 3 further teams.
 - **Service decomposition.** Extracted in-app campaign management from a shared monolith, with datastore isolation and a rollout switcher with instant rollback. Rolled out in 5 stages over two days with zero production incidents; latency 1,580 ms → 784 ms, error rate −75%.
-- **Migration at scale.** Led an 8-service search-domain migration to a new cloud platform with zero production incidents, and retired a legacy Elasticsearch cluster that still had 66 service connections and 22 NSQ channels across 16 teams.
+- **Migration at scale.** Led an 8-service search-domain migration to a new cloud platform with zero production incidents. Separately, decommissioned 3 grocery services with 66 service connections and 22 NSQ channels across 16 teams, and retired a legacy Elasticsearch cluster.
 
 ### On GitHub
 
